@@ -1,0 +1,22 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime configuration, credentials, and logs
+config.json
+api_key
+*.log
+*.ulg
+
+# Captures and generated validation artifacts
+artifacts/
+*.pcap
+*.pcapng
+
+# Vendored binaries and build output
+.vendor/
+build/
+dist/
+*.egg-info/

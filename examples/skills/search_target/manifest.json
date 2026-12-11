@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "id": "search_target",
+  "name": "区域目标搜索",
+  "version": "0.2.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "primary",
+  "requires": [
+    "telemetry.local_position",
+    "control.velocity",
+    "sensor.front_rgb"
+  ],
+  "provides": [
+    "vision.search_target"
+  ],
+  "parameters": {
+    "target_id": "",
+    "target_kind": "object",
+    "calibration_id": "",
+    "min_confidence": 0.8,
+    "region_ne": "[]",
+    "spacing_m": 2.0,
+    "speed_mps": 0.75,
+    "planner": "lanes"
+  },
+  "preconditions": [
+    "armed",
+    "airborne"
+  ]
+}

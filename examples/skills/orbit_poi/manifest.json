@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "id": "orbit_poi",
+  "name": "兴趣点环绕",
+  "version": "0.2.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "primary",
+  "requires": [
+    "telemetry.local_position",
+    "telemetry.attitude",
+    "control.velocity"
+  ],
+  "provides": [
+    "motion.orbit_poi"
+  ],
+  "parameters": {
+    "poi_ne": "[]",
+    "radius_m": 2.0,
+    "laps": 1,
+    "speed_mps": 0.5
+  },
+  "preconditions": [
+    "armed",
+    "airborne"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "lidar_avoid",
+  "name": "激光净空护航",
+  "version": "0.2.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "guard",
+  "requires": [
+    "sensor.lidar",
+    "telemetry.attitude"
+  ],
+  "provides": [
+    "guard.lidar_clearance"
+  ],
+  "parameters": {
+    "clearance_m": 1.0
+  },
+  "preconditions": []
+}

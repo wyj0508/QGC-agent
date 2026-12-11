@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "inputs": {"vehicle": {"link_id": "primary", "sysid": 1, "compid": 1}},
+  "steps": [
+    {"id": "yaw_sources", "module": "knowledge_explain",
+     "args": {"kind": "data", "id": "yaw_rad", "vehicle": {"$ref": "inputs.vehicle"}}},
+    {"id": "depth_source", "module": "knowledge_explain",
+     "args": {"kind": "capability", "id": "sensor.depth", "vehicle": {"$ref": "inputs.vehicle"}}}
+  ]
+}

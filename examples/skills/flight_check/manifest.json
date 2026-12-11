@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "id": "flight_check",
+  "name": "飞行状态诊断",
+  "version": "0.2.0",
+  "role": "diagnostic",
+  "entrypoint": "plugin.py:Skill",
+  "requires": [],
+  "provides": ["telemetry.flight_check"],
+  "parameters": {},
+  "description": "只读诊断通道由 Runtime 从 TelemetryStore 快照提供，不启动 Skill 控制循环。"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "depth_avoid",
+  "name": "前视深度净空护航",
+  "version": "0.1.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "guard",
+  "requires": [
+    "sensor.depth",
+    "telemetry.attitude"
+  ],
+  "provides": [
+    "guard.front_depth_clearance"
+  ],
+  "parameters": {
+    "clearance_m": 1.0
+  },
+  "preconditions": []
+}

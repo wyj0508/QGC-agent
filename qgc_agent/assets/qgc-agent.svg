@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f4e79"/>
+      <stop offset="1" stop-color="#0b1622"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="6" width="244" height="244" rx="54" fill="url(#bg)"/>
+  <rect x="14" y="14" width="228" height="228" rx="46" fill="none" stroke="#2f6fa8" stroke-width="2" opacity="0.6"/>
+
+  <!-- 旋翼 -->
+  <g stroke="#90caf9" stroke-width="6" fill="none" opacity="0.95">
+    <circle cx="46" cy="150" r="23"/>
+    <circle cx="210" cy="150" r="23"/>
+    <circle cx="46" cy="204" r="23"/>
+    <circle cx="210" cy="204" r="23"/>
+  </g>
+
+  <!-- 机臂 -->
+  <g stroke="#4fc3f7" stroke-width="8" stroke-linecap="round">
+    <line x1="88" y1="160" x2="62" y2="154"/>
+    <line x1="168" y1="160" x2="194" y2="154"/>
+    <line x1="88" y1="192" x2="62" y2="198"/>
+    <line x1="168" y1="192" x2="194" y2="198"/>
+  </g>
+
+  <!-- 机身 -->
+  <rect x="96" y="156" width="64" height="40" rx="16" fill="#e3f2fd"/>
+
+  <!-- 上升箭头 -->
+  <g stroke="#ffd54f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M128 132 L128 56"/>
+    <path d="M100 84 L128 56 L156 84"/>
+  </g>
+
+  <!-- 拦截点 -->
+  <circle cx="128" cy="132" r="6" fill="#4fc3f7"/>
+</svg>

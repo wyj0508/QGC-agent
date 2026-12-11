@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "providers": {"task_conditions": "local"},
+  "inputs": {"observations": {"battery_percent": 66}},
+  "steps": [
+    {"id": "available", "module": "task_conditions", "args": {
+      "condition": {"data_id": "battery_percent", "operator": "gt", "expected": 0},
+      "observations": {"$ref": "inputs.observations"}
+    }},
+    {"id": "low", "module": "task_conditions", "when": {"step": "available", "is": "met"}, "args": {
+      "condition": {"data_id": "battery_percent", "operator": "lt", "expected": 30},
+      "observations": {"$ref": "inputs.observations"}
+    }}
+  ]
+}

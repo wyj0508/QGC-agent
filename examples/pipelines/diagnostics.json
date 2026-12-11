@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "inputs": {"vehicle": {"link_id": "primary", "sysid": 1, "compid": 1}},
+  "steps": [
+    {"id": "link", "module": "relay"},
+    {"id": "telemetry", "module": "telemetry", "args": {"vehicle": {"$ref": "inputs.vehicle"}}},
+    {"id": "catalog", "module": "knowledge", "args": {"vehicle": {"$ref": "telemetry.key"}}},
+    {"id": "events", "module": "logs", "args": {"limit": 10}}
+  ]
+}

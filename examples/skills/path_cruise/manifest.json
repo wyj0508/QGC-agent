@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "path_cruise",
+  "name": "航点巡航",
+  "version": "0.2.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "primary",
+  "requires": [
+    "telemetry.local_position",
+    "control.velocity"
+  ],
+  "provides": [
+    "motion.path_cruise"
+  ],
+  "parameters": {
+    "waypoints_ned": "[]",
+    "speed_mps": 1.0,
+    "lookahead_m": 0.75,
+    "require_avoidance": false,
+    "position_source": "fc",
+    "pose_origin_id": ""
+  },
+  "preconditions": [
+    "armed",
+    "airborne"
+  ]
+}

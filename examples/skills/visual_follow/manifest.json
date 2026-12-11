@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "visual_follow",
+  "name": "视觉定距跟随",
+  "version": "0.2.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "primary",
+  "requires": [
+    "telemetry.local_position",
+    "control.velocity",
+    "sensor.front_rgb"
+  ],
+  "provides": [
+    "vision.visual_follow"
+  ],
+  "parameters": {
+    "target_id": "",
+    "target_kind": "object",
+    "calibration_id": "",
+    "min_confidence": 0.8,
+    "distance_m": 5.0,
+    "duration_s": 20.0
+  },
+  "preconditions": [
+    "armed",
+    "airborne"
+  ]
+}

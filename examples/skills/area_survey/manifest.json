@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "area_survey",
+  "name": "区域覆盖",
+  "version": "0.3.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "primary",
+  "requires": [
+    "telemetry.local_position",
+    "control.velocity"
+  ],
+  "provides": [
+    "navigation.area_survey"
+  ],
+  "parameters": {
+    "region_ne": "[]",
+    "spacing_m": 2.0,
+    "speed_mps": 1.0,
+    "footprint_width_m": 0.0,
+    "planner": "lanes",
+    "resume_waypoints": 0
+  },
+  "preconditions": [
+    "armed",
+    "airborne"
+  ]
+}

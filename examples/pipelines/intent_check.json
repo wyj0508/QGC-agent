@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "inputs": {"question": "解锁了吗？"},
+  "steps": [
+    {"id": "interpret", "module": "intent", "args": {"text": {"$ref": "inputs.question"}}},
+    {"id": "is_query", "module": "task_conditions", "args": {
+      "condition": {"data_id": "kind", "operator": "eq", "expected": "query"},
+      "observations": {"kind": {"$ref": "interpret.kind"}}
+    }}
+  ]
+}

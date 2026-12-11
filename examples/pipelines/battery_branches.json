@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "inputs": {
+    "vehicle": {"link_id": "primary", "sysid": 1, "compid": 1},
+    "threshold_percent": 30
+  },
+  "steps": [
+    {
+      "id": "flight",
+      "module": "self_check",
+      "args": {"vehicle": {"$ref": "inputs.vehicle"}}
+    },
+    {
+      "id": "low_battery",
+      "module": "task_conditions",
+      "args": {
+        "condition": {
+          "data_id": "battery_percent",
+          "operator": "lt",
+          "expected": {"$ref": "inputs.threshold_percent"}
+        },
+        "observations": {"battery_percent": {"$ref": "flight.fields.battery_percent.value"}}
+      }
+    },
+    {
+      "id": "low_battery_events",
+      "module": "logs",
+      "when": {"step": "low_battery", "is": "met"},
+      "args": {"limit": 10}
+    },
+    {
+      "id": "missing_data_status",
+      "module": "relay",
+      "when": {"step": "low_battery", "is": "unknown"}
+    }
+  ]
+}

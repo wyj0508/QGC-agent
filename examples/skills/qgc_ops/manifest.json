@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "qgc_ops",
+  "name": "QGC 基础操作",
+  "version": "0.2.0",
+  "entrypoint": "plugin.py:Skill",
+  "requires": [
+    "telemetry.heartbeat"
+  ],
+  "provides": [
+    "motion.arm",
+    "motion.disarm",
+    "motion.takeoff",
+    "motion.land",
+    "motion.rtl",
+    "motion.goto"
+  ],
+  "parameters": {
+    "instruction": ""
+  },
+  "description": "使用 QGC 同款基础指令：解锁/上锁、起飞、降落、返航、飞到坐标。动作仍经统一控制服务校验与 ACK 确认。"
+}

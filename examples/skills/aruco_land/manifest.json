@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "aruco_land",
+  "name": "ArUco 精准降落",
+  "version": "0.1.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "primary",
+  "requires": [
+    "telemetry.local_position",
+    "control.velocity",
+    "sensor.down_rgb"
+  ],
+  "provides": [
+    "vision.aruco_land"
+  ],
+  "parameters": {
+    "target_id": "",
+    "calibration_id": "",
+    "min_confidence": 0.8,
+    "marker_size_m": 0.2,
+    "disarm_on_land": false
+  },
+  "preconditions": [
+    "armed",
+    "airborne"
+  ]
+}

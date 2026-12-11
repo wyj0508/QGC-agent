@@ -1,0 +1,18 @@
+{
+  "environment": "obstacle",
+  "allow_open_sim": false,
+  "mission_timeout_s": 180,
+  "min_battery_percent": 25,
+  "position_source": "fc",
+  "position_fallbacks": [],
+  "pose_origin_id": "",
+  "waypoints": {"P4": [8, 2, -5], "P5": [10, 3, -5]},
+  "regions": {"R1": [[0, 0], [10, 10]], "R2": [[1, 1], [8, 8]]},
+  "calibration": {"front_rgb": "replace-with-front-calibration", "down_rgb": "replace-with-down-calibration"},
+  "markers": {"7": {"size_m": 0.2}},
+  "guards": {
+    "geofence_guard": {"bounds_ned": "[[-15,15],[-15,15],[-12,1]]", "margin_m": 0.5},
+    "lidar_avoid": {"clearance_m": 1.0},
+    "depth_avoid": {"clearance_m": 1.0}
+  }
+}

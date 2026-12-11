@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "timed_motion",
+  "name": "定时运动示例",
+  "version": "0.1.0",
+  "entrypoint": "plugin.py:Skill",
+  "requires": ["telemetry.local_position", "control.velocity"],
+  "provides": ["motion.timed_sequence"],
+  "parameters": {"speed_mps": 0.5, "duration_s": 2.0},
+  "example_only": true,
+  "description": "示例：以固定速度前飞一段时间，然后悬停。不是避障或追踪算法。"
+}

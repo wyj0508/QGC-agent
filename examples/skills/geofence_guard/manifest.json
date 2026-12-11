@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "geofence_guard",
+  "name": "围栏护航",
+  "version": "0.2.0",
+  "entrypoint": "plugin.py:Skill",
+  "role": "guard",
+  "requires": [
+    "telemetry.local_position"
+  ],
+  "provides": [
+    "guard.geofence"
+  ],
+  "parameters": {
+    "bounds_ned": "[]",
+    "polygon_ne": "[]",
+    "margin_m": 1.0
+  },
+  "preconditions": []
+}

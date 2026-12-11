@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "geometry",
+  "name": "几何路径演示",
+  "version": "0.1.0",
+  "entrypoint": "plugin.py:Skill",
+  "requires": ["telemetry.local_position", "control.velocity"],
+  "provides": ["motion.geometry"],
+  "parameters": {"instruction": "画边长 5m 的方"},
+  "example_only": true,
+  "description": "按语义生成圆或正方形相对路径，由统一控制服务跟踪。演示用途，不具备避障或目标追踪能力。"
+}

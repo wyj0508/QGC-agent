@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "inputs": {"vehicle": {"link_id": "primary", "sysid": 1, "compid": 1}},
+  "steps": [
+    {"id": "depth", "module": "sensor_status", "args": {
+      "vehicle": {"$ref": "inputs.vehicle"}, "sensor_id": "front_depth"
+    }},
+    {"id": "offline", "module": "task_conditions", "args": {
+      "condition": {"data_id": "health", "operator": "eq", "expected": "OFFLINE"},
+      "observations": {"health": {"$ref": "depth.inputs.0.health"}}
+    }},
+    {"id": "events", "module": "logs", "when": {"step": "offline", "is": "met"},
+      "args": {"limit": 10}}
+  ]
+}
